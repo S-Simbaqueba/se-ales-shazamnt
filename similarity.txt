@@ -1,0 +1,24 @@
+fft, song 2
+cancion1-rock.wav, 0.605
+cancion2-rock.wav, 1.000
+cancion3-pop.wav, 0.141
+cancion4-clasica.wav, 0.514
+cancion5-todo.wav, 0.499
+fft, song 7
+cancion1-rock.wav, 0.299
+cancion2-rock.wav, 0.383
+cancion3-pop.wav, 0.414
+cancion4-clasica.wav, 0.320
+cancion5-todo.wav, 0.295
+espectograma, song 2
+cancion1-rock.wav, 0.874
+cancion2-rock.wav, 1.000
+cancion3-pop.wav, 0.946
+cancion4-clasica.wav, 0.926
+cancion5-todo.wav, 0.937
+espectograma, song 7
+cancion1-rock.wav, 0.895
+cancion2-rock.wav, 0.902
+cancion3-pop.wav, 0.931
+cancion4-clasica.wav, 0.960
+cancion5-todo.wav, 0.911
