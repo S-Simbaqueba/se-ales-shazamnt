@@ -1,0 +1,6 @@
+fft, canción igual a 2. Tardó 3.7225 segundos
+fft, canción no existe. Tardó 5.2481 segundos
+espectograma, canción igual a 2. Tardó 3.7334 segundos
+espectograma, canción no existe. Tardó 4.5173 segundos
+correlación cruzada, canción igual a 2. Tardó 81.8451 segundos
+Correlación cruzada, canción no existe. Tardó 197.1934 segundos
